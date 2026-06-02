@@ -1,8 +1,13 @@
 # Hi, I'm Jean Vitor 👋
 
-Software Engineer with 5+ years of experience designing and building software solutions for financial platforms, digital wallets, system integrations, and scalable backend services.
+![Golang](https://img.shields.io/badge/Golang-00ADD8?style=flat\&logo=go\&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat\&logo=postgresql\&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat\&logo=docker\&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat\&logo=react\&logoColor=black)
 
-My background spans backend development, frontend applications, mobile solutions, database design, and software architecture. Over the last few years, I've focused primarily on building reliable APIs, transactional systems, and integration-driven platforms using Golang.
+Software Engineer with 5+ years of experience building financial platforms, digital wallets, integrations, APIs, and scalable software solutions.
+
+My primary expertise is backend development, with professional experience across frontend applications, mobile development, database design, software architecture, and distributed systems.
 
 ---
 
@@ -67,8 +72,8 @@ My background spans backend development, frontend applications, mobile solutions
 📧 [2002jeanvitorjv@gmail.com](mailto:2002jeanvitorjv@gmail.com)
 
 💼 LinkedIn
-https://www.linkedin.com/in/jean-vitor-615387214/
+[Jean Vitor](http://www.linkedin.com/in/jean-vitor-615387214/)
 
 ---
 
-> Software engineering is not about writing code. It's about building reliable solutions for real-world problems.
+> Building reliable software, scalable systems, and clean architectures.
