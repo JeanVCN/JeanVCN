@@ -5,6 +5,8 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat\&logo=docker\&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat\&logo=react\&logoColor=black)
 
+[Portfolio](https://jeanvcn.github.io) · [LinkedIn](https://www.linkedin.com/in/jean-vitor-615387214) · [GitHub](https://github.com/JeanVCN)
+
 Software Engineer with 5+ years of experience building financial platforms, digital wallets, integrations, APIs, and scalable software solutions.
 
 My primary expertise is backend development, with professional experience across frontend applications, mobile development, database design, software architecture, and distributed systems.
